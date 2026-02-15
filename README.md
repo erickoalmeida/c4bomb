@@ -1,5 +1,5 @@
 <h1>Projeto: While e contagem, LED com Arduino.</h1>
-<h2> Como feito o projeto?</h2>
+<h2> Como foi feito o projeto?</h2>
 <p>Foi produzido por mim, utilizando recursos de conhecimento. Como: PDFs, cursos. Porém, usado por menos frequencia.</p>
 <h2> Principais componentes utilizados:</h2>
 <ul>
